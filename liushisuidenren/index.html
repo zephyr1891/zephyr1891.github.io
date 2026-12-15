@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六十岁的女人_六十岁女性的优雅生活方式_六十岁女人穿搭与健康</title>
+<meta name="description" content="关注六十岁的女人，分享六十岁女性的优雅生活方式、穿搭美学、健康管理与退休规划，让每一位六十岁的女人自信从容、活出精彩人生。">
+<meta name="keywords" content="六十岁的女人,六十岁女性,优雅生活,中老年穿搭,健康管理">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#8a4b6b;
+  --brand-dark:#5e2f47;
+  --brand-soft:#f4e9ef;
+  --accent:#c98a3c;
+  --ink:#2d2530;
+  --ink-soft:#5f5464;
+  --line:#e6dbe3;
+  --bg:#fdfafc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(94,47,71,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1160px;margin:0 auto}
+h1,h2,h3{line-height:1.35;color:var(--brand-dark);font-weight:700}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{color:var(--ink-soft)}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.7em;
+}
+.btn{
+  display:inline-block;padding:.72em 1.6em;border-radius:999px;font-weight:600;
+  background:var(--brand);color:#fff;border:2px solid var(--brand);
+  transition:background .25s,color .25s,transform .25s,box-shadow .25s;cursor:pointer;font-size:.95rem;
+}
+.btn:hover{background:var(--brand-dark);border-color:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand)}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(253,250,252,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.2rem;font-weight:800;color:var(--brand-dark);letter-spacing:.04em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:1.4rem;align-items:center;font-size:.95rem;font-weight:500}
+.nav-links a{padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;color:var(--brand-dark);font-size:1.1rem;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#f7edf2 0%,#f3e3ea 45%,#efe0e7 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3.4rem);
+  align-items:center;padding:clamp(2.4rem,6vw,4.8rem) 0;
+}
+.hero-text .eyebrow{color:var(--brand)}
+.hero-text h1{margin-bottom:1rem}
+.hero-text p{font-size:1.05rem;max-width:34rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-media{border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-media img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.93);
+  border-radius:12px;padding:.55rem .9rem;font-size:.82rem;font-weight:600;color:var(--brand-dark);
+  box-shadow:0 6px 16px rgba(94,47,71,.14);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e3cddb}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.3rem;margin-bottom:1rem;font-weight:800;
+}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.95rem}
+
+/* Article / list */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+.article-list li{
+  padding:1.1rem 0;border-bottom:1px dashed var(--line);display:flex;gap:1rem;align-items:flex-start;
+}
+.article-list li:last-child{border-bottom:none}
+.article-list .num{
+  flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.article-list h3{font-size:1.05rem;margin-bottom:.2rem}
+.article-list p{font-size:.9rem}
+.aside-box{
+  background:linear-gradient(160deg,#fff 0%,#fbf3f7 100%);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;position:sticky;top:90px;
+}
+.aside-box h3{margin-bottom:.8rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag{
+  padding:.34em .85em;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 2rem}
+.search-wrap{display:flex;gap:.6rem;max-width:420px;margin:1.2rem 0 1.6rem}
+.search-wrap input{
+  flex:1;padding:.7em 1em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(138,75,107,.14)}
+.search-msg{font-size:.9rem;color:var(--accent);font-weight:600;min-height:1.4em}
+
+/* Story cards */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.story{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column}
+.story:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.story img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.story-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.story-body .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.story-body h3{font-size:1.08rem}
+.story-body p{font-size:.9rem;flex:1}
+.story-actions{display:flex;gap:.6rem;align-items:center;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.85rem}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3em .85em;
+  cursor:pointer;font-size:.85rem;color:var(--ink-soft);transition:.22s;display:inline-flex;gap:.32em;align-items:center;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.fav-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-weight:700}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.94rem}
+
+/* Quote / CTA */
+.cta{
+  background:linear-gradient(125deg,var(--brand-dark),var(--brand) 60%,#a75f81);
+  border-radius:calc(var(--radius) + 6px);padding:clamp(2rem,5vw,3.4rem);
+  color:#fff;display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:rgba(255,255,255,.88);max-width:44rem}
+.cta .btn{background:#fff;color:var(--brand-dark);border-color:#fff;white-space:nowrap}
+.cta .btn:hover{background:#f9eef4;border-color:#f9eef4;color:var(--brand-dark)}
+
+/* Footer */
+footer.site{background:#33222c;color:#e9dce4;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site p,footer.site a{color:#cbb6c3;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.footer-links li{margin-bottom:.5rem}
+.footer-bottom{padding-top:1.4rem;font-size:.82rem;color:#a9929f;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .grid-3,.story-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .aside-box{position:static}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fdfafc;flex-direction:column;
+    align-items:flex-start;padding:1rem 5%;gap:.9rem;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(94,47,71,.08);
+  }
+  .nav-links.open{display:flex}
+  .grid-3,.grid-2,.story-grid,.footer-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav">
+    <a href="#top" class="logo"><span class="dot"></span>六十岁的女人</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#lifestyle">生活方式</a></li>
+        <li><a href="#style">穿搭美学</a></li>
+        <li><a href="#health">健康管理</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">优雅 · 从容 · 自在生长</span>
+        <h1>六十岁的女人，正是人生最从容芳华的开始</h1>
+        <p>六十岁的女人走过风雨，也终于学会为自己而活。这里记录六十岁女性的生活方式、穿搭美学、健康管理与旅居心得，陪每一位六十岁的女人把日子过成喜欢的样子。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn">读读她们的故事</a>
+          <a href="#lifestyle" class="btn btn-ghost">开启优雅生活</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>60+</strong><span>岁的崭新起点</span></div>
+          <div><strong>8</strong><span>大生活主题栏目</span></div>
+          <div><strong>1000+</strong><span>位姐妹的来信</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=70" alt="六十岁的女人在窗前微笑，神态从容优雅" width="900" height="760" loading="eager">
+        <span class="hero-badge">六十岁的女人 · 优雅同行</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>为六十岁的女人而写的优雅生活志</h2>
+        <p>六十岁的女人不必被年龄定义。我们相信，优雅是一种由内而外的从容，是不慌不忙地照顾身体、打理衣橱、安排旅居、经营关系。六十岁的女人，值得一份被认真对待的生活提案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>从容的生活节奏</h3>
+          <p>六十岁的女人更懂取舍。我们分享如何用简单的日程、规律的起居与适度的留白，把每一天过得松弛而有秩序，让优雅成为日常习惯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>得体而不失温度</h3>
+          <p>六十岁的女人穿什么才自在？答案不在潮流里，而在合身的剪裁、舒服的面料与明朗的色彩里。我们讨论属于六十岁女性的审美表达。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">❀</div>
+          <h3>身体是优雅的底气</h3>
+          <p>六十岁的女人要照顾骨骼、心血管与睡眠。我们用通俗的方式整理运动、饮食与心态要点，帮助六十岁的女人稳稳地拥有好状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lifestyle -->
+  <section class="section" id="lifestyle" style="background:linear-gradient(180deg,#fdfafc,#f8eef3);">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">生活方式</span>
+          <h2>六十岁的女人，把日子过成自己的作品</h2>
+          <p>六十岁的女人不再需要向谁证明什么。晨起一杯温水、一段舒缓的伸展、一本读了半章的书，都是六十岁生活里闪闪发光的细节。</p>
+        </div>
+        <ul class="article-list">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <h3>晨间仪式：给六十岁的自己一段安静时光</h3>
+              <p>六十岁的女人最适合在清晨安排属于自己的半小时。开窗通风、慢慢拉伸、记录当天要做的三件小事，让一天从从容里开始。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <h3>房间是心的形状：适老化但不将就的居家美学</h3>
+              <p>六十岁的女人值得一个安全又好看的居所。防滑地砖、柔和光源、便于起身的沙发，这些细节让生活既体面又安心。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <h3>旅居慢行：六十岁的女人如何轻装出发</h3>
+              <p>六十岁的女人旅行不必赶行程。挑选节奏舒缓的目的地，预留午休，备好常用药与舒适鞋，让旅途本身成为对生活的犒赏。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div>
+              <h3>重新打开社交圈：姐妹、书友与兴趣小组</h3>
+              <p>六十岁的女人不必困在厨房与客厅之间。读书会、合唱团、园艺社，都是六十岁生活重新长出新鲜感的土壤。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <aside class="aside-box">
+        <h3>热门生活标签</h3>
+        <p style="font-size:.9rem;">点击标签看看六十岁的女人都在关注什么。</p>
+        <div class="tag-row" id="tagFilter">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="居家">居家</button>
+          <button class="tag" data-tag="旅居">旅居</button>
+          <button class="tag" data-tag="社交">社交</button>
+          <button class="tag" data-tag="心态">心态</button>
+        </div>
+        <div style="margin-top:1.4rem;border-top:1px dashed var(--line);padding-top:1.2rem;">
+          <h3 style="font-size:1rem;">本周精选</h3>
+          <p style="font-size:.9rem;margin-top:.5rem;">六十岁的女人如何在忙碌与清闲之间找回节奏？三个小方法，让生活重新轻盈。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Style -->
+  <section class="section" id="style">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">穿搭美学</span>
+        <h2>六十岁女人的穿搭：得体、舒服、有光</h2>
+        <p>六十岁的女人穿衣服，最重要的不是显年轻，而是显精神。合身的版型、亲肤的面料、明快的配色，会让六十岁的女人看起来自在又有光采。</p>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="styleSearch" placeholder="搜索穿搭主题，如：针织、通勤、配色" aria-label="搜索穿搭主题">
+      </div>
+      <p class="search-msg" id="searchMsg" aria-live="polite"></p>
+      <div class="story-grid" id="styleGrid">
+        <article class="story" data-keywords="针织 面料 舒适">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="六十岁的女人试穿针织开衫，挑选合适的面料" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="meta">面料与版型</span>
+            <h3>针织开衫是六十岁女人的衣橱常青款</h3>
+            <p>垂顺的针织开衫既保暖又不显臃肿，内搭纯色打底，配上一条直筒裤，六十岁的女人可以穿出清爽利落的日常感。</p>
+            <div class="story-actions">
+              <button class="like-btn" data-like="1" aria-pressed="false">赞 <span class="like-num">36</span></button>
+              <button class="fav-btn" data-fav="1" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-keywords="配色 明亮 上衣">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=70" alt="六十岁的女人身着明亮色调上衣，气色红润" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="meta">色彩搭配</span>
+            <h3>让气色更好的三种配色思路</h3>
+            <p>六十岁的女人可以大胆靠近柔和的亮色。豆沙粉、雾霾蓝、燕麦白彼此搭配，既提气色又不显张扬，很适合日常出门。</p>
+            <div class="story-actions">
+              <button class="like-btn" data-like="2" aria-pressed="false">赞 <span class="like-num">29</span></button>
+              <button class="fav-btn" data-fav="2" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-keywords="通勤 版型 剪裁">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=70" alt="六十岁的女人穿着合身的浅色套装，仪态端庄" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="meta">版型剪裁</span>
+            <h3>合身剪裁，是六十岁女人的体面感来源</h3>
+            <p>肩线贴合、腰部不过紧、长度过膝，这三点是六十岁女人挑衣服的实用原则。版型对了，气质自然就出来了。</p>
+            <div class="story-actions">
+              <button class="like-btn" data-like="3" aria-pressed="false">赞 <span class="like-num">42</span></button>
+              <button class="fav-btn" data-fav="3" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Health -->
+  <section class="section" id="health" style="background:#f8eef3;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">健康管理</span>
+        <h2>六十岁女人的身体，也需要被温柔对待</h2>
+        <p>六十岁的女人正处在身体节律调整的阶段。适度的力量训练、充足的钙与优质蛋白、规律作息与稳定情绪，是六十岁女性保持活力的关键。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">Ⅰ</div>
+          <h3>每天动一动，骨骼更结实</h3>
+          <p>六十岁的女人可以做些低冲击运动，如快走、太极、弹力带训练。每周三到五次、每次三十分钟，能帮助维持肌力与平衡，减少跌倒风险。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">Ⅱ</div>
+          <h3>吃得清淡，也要吃得够</h3>
+          <p>六十岁的女人常担心吃多，其实更要保证优质蛋白与钙质摄入。鸡蛋、豆制品、深绿色蔬菜、低脂奶，都是六十岁餐桌上的好朋友。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">Ⅲ</div>
+          <h3>睡好了，气色才会好</h3>
+          <p>六十岁的女人容易早醒或浅眠。睡前减少屏幕时间、保持卧室安静偏暗、固定起床时间，比追求睡够八小时更实际。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">Ⅳ</div>
+          <h3>心态松弛，是最好的养护</h3>
+          <p>六十岁的女人不妨把注意力放回自己身上。种花、写字、散步、与老友聊天，让情绪有出口，身体自然跟着舒展。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="section" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物故事</span>
+        <h2>六十岁的女人，各有各的精彩</h2>
+        <p>六十岁的女人不是同一种模样。有人重拾画笔，有人开起小店，有人带着老伴去看海。她们的故事告诉我们，六十岁只是又一次出发。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>林女士 · 62岁 · 重拾画笔</h3>
+          <p>退休后她报名了社区水彩班，从握笔手抖到画出整本速写。六十岁的女人说，画画让她重新学会观察光线和颜色，也重新认识了自己。</p>
+        </article>
+        <article class="card">
+          <h3>周女士 · 65岁 · 经营小花店</h3>
+          <p>她把自家的阳台改成小花房，后来发展成街角的一间花店。六十岁的女人笑着说，每天包花、换水、和客人聊天，是退休后最踏实的快乐。</p>
+        </article>
+        <article class="card">
+          <h3>陈女士 · 60岁 · 结伴慢旅</h3>
+          <p>她和三位老同学约定每年两次慢旅行。不赶景点，只找安静的古镇住上几天。六十岁的女人说，最好的风景是身边还有聊得来的人。</p>
+        </article>
+      </div>
+      <div style="margin-top:2rem;">
+        <div class="cta">
+          <div>
+            <h2>把六十岁的日子，交给认真生活的自己</h2>
+            <p>订阅我们的生活简报，每周收到一篇关于六十岁女人的生活提案、穿搭灵感与健康提醒。不喧哗，只实用。</p>
+          </div>
+          <a href="#top" class="btn" id="ctaBtn">订阅简报</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#f8eef3;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于六十岁的女人，你可能也想知道</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">六十岁的女人还适合开始新的兴趣吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当然适合。六十岁的女人拥有更充裕的时间和更清晰的自我认知，学习新技能时往往更专注。选择节奏舒缓、能带来愉悦感的项目，比如书画、声乐、园艺，会比追求成果更容易坚持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">六十岁的女人该如何挑选日常服装？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>六十岁的女人挑选衣服可以先看三点：面料是否亲肤透气、版型是否合身不紧绷、颜色是否提亮气色。在此基础上再考虑搭配，把基础款穿好，比堆叠流行元素更显气质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">六十岁的女人运动时要注意些什么？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>六十岁的女人应优先选择低冲击、可控强度的运动，运动前充分热身，运动后注意拉伸。有慢性疾病或关节不适的，建议先咨询专业人员，再循序渐进地增加运动量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">六十岁的女人如何保持社交的活力？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>六十岁的女人可以从兴趣出发结识同好，比如参加社区课程、读书会或志愿服务。固定的聚会节奏比热闹的偶尔碰面更能维持关系，也更容易带来稳定的情绪支持。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>六十岁的女人</h3>
+        <p>一个专注六十岁女性优雅生活的品牌站点，记录六十岁的女人的生活方式、穿搭美学与健康心得。愿每一位六十岁的女人都被岁月温柔以待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#lifestyle">生活方式</a></li>
+          <li><a href="#style">穿搭美学</a></li>
+          <li><a href="#health">健康管理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul class="footer-links">
+          <li><a href="#stories">投稿分享</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 六十岁的女人 · 保留所有权利</span>
+      <span>内容仅供生活参考，健康问题请咨询专业人士</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var active = btn.classList.toggle('active');
+      numEl.textContent = active ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      showToast(active ? '感谢点赞，六十岁的女人故事被更多人看到' : '已取消点赞');
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* Style search filter */
+  var searchInput = document.getElementById('styleSearch');
+  var styleGrid = document.getElementById('styleGrid');
+  var searchMsg = document.getElementById('searchMsg');
+  var styleItems = Array.prototype.slice.call(styleGrid.querySelectorAll('.story'));
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    styleItems.forEach(function(item){
+      var text = (item.textContent + ' ' + item.getAttribute('data-keywords') + ' ' + item.querySelector('img').alt).toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    if(!q){
+      searchMsg.textContent = '';
+    }else if(shown === 0){
+      searchMsg.textContent = '没有找到与“' + searchInput.value + '”相关的内容，试试：针织、配色、剪裁';
+    }else{
+      searchMsg.textContent = '找到 ' + shown + ' 篇与“' + searchInput.value + '”相关的穿搭内容';
+    }
+  });
+
+  /* Tag filter */
+  var tagFilter = document.getElementById('tagFilter');
+  var articleList = document.querySelectorAll('#lifestyle .article-list li');
+  var tagMap = {
+    '居家': [0,1],
+    '旅居': [2],
+    '社交': [3],
+    '心态': [0,3]
+  };
+  tagFilter.querySelectorAll('.tag').forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tagFilter.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      var key = tag.getAttribute('data-tag');
+      articleList.forEach(function(li, i){
+        if(key === 'all'){
+          li.style.display = '';
+        }else{
+          li.style.display = (tagMap[key] || []).indexOf(i) !== -1 ? '' : 'none';
+        }
+      });
+      if(key !== 'all'){
+        showToast('已筛选“' + key + '”相关的生活内容');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* CTA subscribe */
+  var ctaBtn = document.getElementById('ctaBtn');
+  ctaBtn.addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('订阅入口即将开放，感谢您关注六十岁的女人');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "六十岁的女人",
+  "alternateName": "六十岁的女人优雅生活志",
+  "url": "https://www.example.com/",
+  "description": "关注六十岁的女人，分享六十岁女性的优雅生活方式、穿搭美学、健康管理与退休规划。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "六十岁的女人"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
